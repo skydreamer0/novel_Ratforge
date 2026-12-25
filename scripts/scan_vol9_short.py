@@ -21,7 +21,7 @@ def scan_volume(dir_path):
     return results
 
 if __name__ == "__main__":
-    vol9_path = r"d:\專案\novel_Ratforge\章稿\S2-深淵篇\第9卷_墜落地"
+    vol9_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "章稿", "S2-深淵篇", "第9卷_墜落地")
     chapters = scan_volume(vol9_path)
     # Sort by word count ascending
     chapters.sort(key=lambda x: x[1])

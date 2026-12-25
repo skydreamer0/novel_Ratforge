@@ -1,6 +1,8 @@
 
 import os
 
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 def count_words(filepath):
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
@@ -33,5 +35,5 @@ def scan_directory(directory_path, volume_name):
             print(f"    - {filename}: {count} 字")
     print("-" * 30)
 
-scan_directory(r"d:\專案\novel_Ratforge\章稿\S2-深淵篇\第9卷_墜落地", "第9卷")
-scan_directory(r"d:\專案\novel_Ratforge\章稿\S2-深淵篇\第10卷_失落科技樹", "第10卷")
+scan_directory(os.path.join(ROOT, "章稿", "S2-深淵篇", "第9卷_墜落地"), "第9卷")
+scan_directory(os.path.join(ROOT, "章稿", "S2-深淵篇", "第10卷_失落科技樹"), "第10卷")
