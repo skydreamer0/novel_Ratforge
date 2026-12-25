@@ -21,7 +21,7 @@ def scan_file(file_path):
         return []
 
 def main():
-    target_dir = r"d:\專案\novel_Ratforge\章稿"
+    target_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "章稿")
     results = []
     
     print(f"開始掃描簡體字於: {target_dir}...")
